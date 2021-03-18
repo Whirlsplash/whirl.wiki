@@ -1,4 +1,4 @@
-## NET.worlds.network.BuddyListUpdateCmd.class
+## NET.worlds.network.roomIDReqCmd.class
 ```java
 package NET.worlds.network;
 
