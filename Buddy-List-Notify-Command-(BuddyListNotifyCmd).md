@@ -8,6 +8,10 @@ import java.io.IOException;
 public class BuddyListNotifyCmd extends receivedNetPacket {
   public static final byte BUDDYLISTNOTIFYCMD = 30;
   
+  protected String buddyName;
+  
+  protected int loggedOn;
+  
   // ...
 }
 ```
