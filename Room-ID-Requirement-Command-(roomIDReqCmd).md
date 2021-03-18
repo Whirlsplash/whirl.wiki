@@ -1,4 +1,4 @@
-## NET.worlds.network.roomIDReqCmd.class
+## NET.worlds.network.roomIDReqCmd
 ```java
 package NET.worlds.network;
 
