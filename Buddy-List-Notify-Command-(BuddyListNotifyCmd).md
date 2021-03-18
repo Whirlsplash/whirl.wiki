@@ -1,4 +1,4 @@
-## NET.worlds.network.BuddyListNotifyCmd.class
+## NET.worlds.network.BuddyListNotifyCmd
 ```java
 package NET.worlds.network;
 
