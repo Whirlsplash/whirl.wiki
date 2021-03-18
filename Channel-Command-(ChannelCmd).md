@@ -1,4 +1,4 @@
-## NET.worlds.network.ChannelCmd.class
+## NET.worlds.network.ChannelCmd
 ```java
 package NET.worlds.network;
 
