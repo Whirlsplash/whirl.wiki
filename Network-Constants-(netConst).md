@@ -1,4 +1,4 @@
-## NET.worlds.network.netConst.class
+## NET.worlds.network.netConst
 ```java
 package NET.worlds.network;
 
