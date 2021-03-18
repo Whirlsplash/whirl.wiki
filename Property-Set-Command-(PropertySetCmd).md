@@ -1,4 +1,4 @@
-## NET.worlds.network.PropertySetCmd.class
+## NET.worlds.network.PropertySetCmd
 ```java
 package NET.worlds.network;
 
